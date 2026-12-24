@@ -39,9 +39,12 @@ Run on Linux/macOS:
 Screenshots of the program operations are included in this repository.
 
 ## Team Members
-1. [Student Name 1] - [Register Number]
-2. [Student Name 2] - [Register Number]
-3. [Student Name 3] - [Register Number]
+1. Dhilip V – 7376261CS184
+2. Dheepan Karthick T S – 7376261CS183
+3. Devadharshan – 7376261CS162
+
+## Department
+Computer Science and Engineering (CSE)
 
 ## Course Details
 - Course: 26GE005 Problem Solving Using C
